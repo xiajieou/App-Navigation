@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">App Navigation</string>
+
+    <string name="home">Home</string>
+    <string name="contact">Contact</string>
+    <string name="back_button">Back to Home</string>
+    <string name="profile_photo">Profile photo of Xia Jie Ou</string>
+    <string name="contact_name">Xia Jie Ou</string>
+    <string name="contact_email">xiajieou.yc@gmail.com</string>
+
+    <string name="team1">1. Florida Gators</string>
+    <string name="team2">2. St. John\'s Red Storm</string>
+    <string name="team3">3. Texas Tech Red Raiders</string>
+    <string name="team4">4. Maryland Terrapins</string>
+    <string name="team5">5. Memphis Tigers</string>
+    <string name="team6">6. Missouri Tigers</string>
+    <string name="team7">7. Kansas Jayhawks</string>
+    <string name="team8">8. UConn Huskies</string>
+    <string name="team9">9. Oklahoma Sooners</string>
+    <string name="team10">10. Arkansas Razorbacks</string>
+</resources>
